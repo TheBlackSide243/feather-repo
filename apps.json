@@ -305,6 +305,12 @@
       "appPermissions": {},
       "versions": [
         {
+          "version": "0.12.0",
+          "date": "2026-11-30T06:03:00Z",
+          "size": 12083691,
+          "downloadURL": "https://github.com/TheBlackSide243/skiapex-ios/releases/download/v0.12.0/SkiApex-0.12.0-unsigned.ipa"
+        },
+        {
           "version": "0.11.0",
           "date": "2026-11-28T20:17:28Z",
           "size": 11911660,
@@ -357,18 +363,12 @@
           "date": "2026-11-23T23:12:27Z",
           "size": 11362761,
           "downloadURL": "https://github.com/TheBlackSide243/skiapex-ios/releases/download/v0.6.2/SkiApex-0.6.2-unsigned.ipa"
-        },
-        {
-          "version": "0.6.1",
-          "date": "2026-11-23T21:49:14Z",
-          "size": 5090254,
-          "downloadURL": "https://github.com/TheBlackSide243/skiapex-ios/releases/download/v0.6.1/SkiApex-0.6.1-unsigned.ipa"
         }
       ],
-      "version": "0.11.0",
-      "versionDate": "2026-11-28T20:17:28Z",
-      "size": 11911660,
-      "downloadURL": "https://github.com/TheBlackSide243/skiapex-ios/releases/download/v0.11.0/SkiApex-0.11.0-unsigned.ipa"
+      "version": "0.12.0",
+      "versionDate": "2026-11-30T06:03:00Z",
+      "size": 12083691,
+      "downloadURL": "https://github.com/TheBlackSide243/skiapex-ios/releases/download/v0.12.0/SkiApex-0.12.0-unsigned.ipa"
     }
   ],
   "news": []
