@@ -5,6 +5,58 @@
   "website": "https://github.com/TheBlackSide243/feather-repo",
   "apps": [
     {
+      "name": "openGym Plus",
+      "bundleIdentifier": "ch.opengym.plus",
+      "developerName": "TheBlackSide243 (based on openGym)",
+      "iconURL": "https://raw.githubusercontent.com/TheBlackSide243/feather-repo/main/icons/opengym.png",
+      "localizedDescription": "An unofficial build of openGym with extra features: a Health area with Apple Health and RENPHO, a music bar, machine settings and photos per exercise, health widgets on Home, Settings as a tab. Not affiliated with the original project. AGPL-3.0-or-later; source at github.com/TheBlackSide243/openGym.",
+      "subtitle": "Self-hosted gym and body-weight tracker",
+      "tintColor": "30D158",
+      "versions": [
+        {
+          "version": "1.4.7.1",
+          "date": "2026-12-13T22:27:11Z",
+          "size": 223432988,
+          "downloadURL": "https://github.com/TheBlackSide243/openGym/releases/download/plus-1.4.7.1/openGym-plus-unsigned.ipa"
+        },
+        {
+          "version": "1.4.6.2",
+          "date": "2026-12-04T12:03:32Z",
+          "size": 221358356,
+          "downloadURL": "https://github.com/TheBlackSide243/openGym/releases/download/plus-1.4.6.2/openGym-plus-unsigned.ipa"
+        },
+        {
+          "version": "1.4.6.1",
+          "date": "2026-12-03T21:36:26Z",
+          "size": 221357948,
+          "downloadURL": "https://github.com/TheBlackSide243/openGym/releases/download/plus-1.4.6.1/openGym-plus-unsigned.ipa"
+        },
+        {
+          "version": "1.4.5.1",
+          "date": "2026-11-19T10:21:32Z",
+          "size": 220600345,
+          "downloadURL": "https://github.com/TheBlackSide243/openGym/releases/download/plus-1.4.5.1/openGym-plus-unsigned.ipa"
+        },
+        {
+          "version": "1.4.4.4",
+          "date": "2026-11-04T12:04:31Z",
+          "size": 215840051,
+          "downloadURL": "https://github.com/TheBlackSide243/openGym/releases/download/plus-1.4.4.4/openGym-plus-unsigned.ipa"
+        },
+        {
+          "version": "1.4.4.3",
+          "date": "2026-11-04T11:12:29Z",
+          "size": 215835100,
+          "downloadURL": "https://github.com/TheBlackSide243/openGym/releases/download/plus-1.4.4.3/openGym-plus-unsigned.ipa"
+        }
+      ],
+      "appPermissions": {},
+      "version": "1.4.7.1",
+      "versionDate": "2026-12-13T22:27:11Z",
+      "size": 223432988,
+      "downloadURL": "https://github.com/TheBlackSide243/openGym/releases/download/plus-1.4.7.1/openGym-plus-unsigned.ipa"
+    },
+    {
       "name": "TrackLap",
       "bundleIdentifier": "com.local.tracklap",
       "developerName": "TheBlackSide243",
