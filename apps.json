@@ -347,16 +347,22 @@
       "appPermissions": {},
       "versions": [
         {
+          "version": "0.1.1",
+          "date": "2026-12-23T16:12:42Z",
+          "size": 1450151,
+          "downloadURL": "https://github.com/TheBlackSide243/mygarage-ios/releases/download/v0.1.1/MyGarage-0.1.1-unsigned.ipa"
+        },
+        {
           "version": "0.1.0",
           "date": "2026-12-23T06:25:07Z",
           "size": 1448388,
           "downloadURL": "https://github.com/TheBlackSide243/mygarage-ios/releases/download/v0.1.0/MyGarage-0.1.0-unsigned.ipa"
         }
       ],
-      "version": "0.1.0",
-      "versionDate": "2026-12-23T06:25:07Z",
-      "size": 1448388,
-      "downloadURL": "https://github.com/TheBlackSide243/mygarage-ios/releases/download/v0.1.0/MyGarage-0.1.0-unsigned.ipa"
+      "version": "0.1.1",
+      "versionDate": "2026-12-23T16:12:42Z",
+      "size": 1450151,
+      "downloadURL": "https://github.com/TheBlackSide243/mygarage-ios/releases/download/v0.1.1/MyGarage-0.1.1-unsigned.ipa"
     }
   ],
   "news": []
