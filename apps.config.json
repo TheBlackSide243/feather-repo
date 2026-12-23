@@ -13,5 +13,8 @@
   },
   "com.local.skiapex": {
     "downloadURL": "https://github.com/TheBlackSide243/skiapex-ios/releases/download/v{version}/SkiApex-{version}-unsigned.ipa"
+  },
+  "com.local.mygarage": {
+    "downloadURL": "https://github.com/TheBlackSide243/mygarage-ios/releases/download/v{version}/MyGarage-{version}-unsigned.ipa"
   }
 }

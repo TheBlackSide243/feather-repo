@@ -335,6 +335,28 @@
       "versionDate": "2026-12-09T20:48:52Z",
       "size": 12162195,
       "downloadURL": "https://github.com/TheBlackSide243/skiapex-ios/releases/download/v0.13.1/SkiApex-0.13.1-unsigned.ipa"
+    },
+    {
+      "name": "MyGarage",
+      "bundleIdentifier": "com.local.mygarage",
+      "developerName": "TheBlackSide243",
+      "iconURL": "https://raw.githubusercontent.com/TheBlackSide243/feather-repo/main/icons/mygarage.png",
+      "localizedDescription": "Your garage in your pocket. Add your cars, motorbikes, scooters and vans with their photo: each starts with the typical maintenance plan, and a dial with a needle shows the km or months left to the next service. Intervals start from typical values and you set them to what the service book says. Keep the history of services and repairs with photos of the work and invoices, the registration certificate and other papers, the deadlines (inspection, road tax, insurance) with reminders, and what you spend, month by month and per km. Use it locally, with no account, or connect it to the MyGarage server on your NAS: the garage is the same on iPhone, iPad and the website, the server can find a photo of the model on Wikipedia and your home AI (Ollama) can look up the technical sheet. Two looks, Night and Day. In Italian.",
+      "subtitle": "Services, deadlines and spending of your vehicles",
+      "tintColor": "FF4B2B",
+      "appPermissions": {},
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-23T06:25:07Z",
+          "size": 1448388,
+          "downloadURL": "https://github.com/TheBlackSide243/mygarage-ios/releases/download/v0.1.0/MyGarage-0.1.0-unsigned.ipa"
+        }
+      ],
+      "version": "0.1.0",
+      "versionDate": "2026-12-23T06:25:07Z",
+      "size": 1448388,
+      "downloadURL": "https://github.com/TheBlackSide243/mygarage-ios/releases/download/v0.1.0/MyGarage-0.1.0-unsigned.ipa"
     }
   ],
   "news": []
